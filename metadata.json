@@ -1,0 +1,9 @@
+{
+  "name": "SecurityPro Intelligent Platform",
+  "description": "Une plateforme de gestion de sécurité complète et avancée pour les entreprises de gardiennage, comprenant des analyses automatisées, la compréhension des incidents, des rapports vocaux et une surveillance en temps réel.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
